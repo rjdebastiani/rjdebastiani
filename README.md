@@ -10,8 +10,9 @@
 
 <br />
 
-I am **Rafael Junior Fenker Debastiani**, a software developer with **14 years of experience** (7+ years professional), based in **Brazil**. <br />
-My core focus is building scalable SaaS backends and robust RESTful APIs using **Python**, **Django**, and **DRF**.
+I am **Rafael Junior Fenker Debastiani**, a Senior Software Developer focused on **Python**, **Django**, and **DRF**. <br />
+I design and build high-availability microservices and RESTful APIs for complex SaaS environments. <br />
+My expertise lies in engineering the core logic for large-scale enterprise applications.
 
 </div>
 
