@@ -4,11 +4,7 @@
 
 **Senior Software Developer · Founder at [debastiani.dev](https://debastiani.dev)**
 
-[![Website](https://img.shields.io/badge/Website-debastiani.dev-334155?style=flat-square)](https://debastiani.dev)
-[![Vektryn](https://img.shields.io/badge/Vektryn-Live_Demo-0F766E?style=flat-square)](https://vektryn.debastiani.dev/demo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rjdebastiani-0A66C2?style=flat-square)](https://www.linkedin.com/in/rjdebastiani/)
-[![Instagram](https://img.shields.io/badge/Instagram-rjdebastiani-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rjdebastiani)
-[![Email](https://img.shields.io/badge/Email-rafael%40debastiani.dev-334155?style=flat-square)](mailto:rafael@debastiani.dev)
+[debastiani.dev](https://debastiani.dev) · [Vektryn Live Demo](https://vektryn.debastiani.dev/demo) · [LinkedIn](https://www.linkedin.com/in/rjdebastiani/) · [Instagram](https://instagram.com/rjdebastiani) · [rafael@debastiani.dev](mailto:rafael@debastiani.dev)
 
 <br />
 
@@ -50,7 +46,7 @@ Full-lifecycle job search workspace combining streaming ingestion, hybrid vector
 **Data, Messaging & Search**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-334155?style=flat-square&logo=apachekafka&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
@@ -59,6 +55,6 @@ Full-lifecycle job search workspace combining streaming ingestion, hybrid vector
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=FCC624)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
